@@ -1,5 +1,3 @@
-const API_KEY = "AIzaSyBzDyfUGU1cw7J8rlblvWMWXhveAjwAchU";
-
 // Helper function to summarize any text with Gemini
 async function summarizeText(rawText) {
   const summaryDiv = document.getElementById("summary");
@@ -11,7 +9,7 @@ async function summarizeText(rawText) {
   const trimmedText = rawText.slice(0, 15000);
 
   const response = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${API_KEY}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${CONFIG.API_KEY}`,
     {
       method: "POST",
       headers: { "Content-Type": "application/json" },
