@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 340px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1557b0;
+    }
+    button:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+    #summary {
+      margin-top: 14px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #202124;
+    }
+    #buttonsDiv {
+    display: flex;
+    gap: 12px;        /* Equal gap in the middle between the two buttons */
+    padding: 0 8px;   /* Equal gap on the left and right sides */
+    }
+
+    #buttonsDiv button {
+    flex: 1;          /* Makes both buttons the exact same width */
+    width: auto;      /* Overrides any earlier width: 100% */
+    }
+  </style>
+</head>
+<body>
+ <div id ="buttonsDiv">
+    <button id="summarizeBtn">Summarize This Page</button>
+  <button id="copyBtn">Copy Text</button>
+ </div>
+  <div id="summary"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
